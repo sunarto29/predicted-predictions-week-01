@@ -34,8 +34,8 @@ mean return. So the bot is built to be boring on purpose:
 
 Every race order is tagged `mf1.<commit8>.<n>` for repo-to-tape
 attribution. `PREDICTED.json` binds the entry to the fresh predicted.gg
-agent by signed receipt; the sandbox entrypoints (`main.py`, `main.ts`)
-only copy it to `/output/PREDICTED.json`.
+agent by signed receipt; the single sandbox entrypoint (`main.ts`)
+validates it and copies it unchanged to `/output/PREDICTED.json`.
 
 ## Run the live bot
 
